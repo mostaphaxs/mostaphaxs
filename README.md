@@ -18,7 +18,7 @@
 <!-- ============ ABOUT ============ -->
 ## ⟡ whoami
 
-```ts
+ts
 const mustapha = {
   role:       "Software Engineer · Full-Stack Developer",
   location:   "Morocco 🇲🇦 · open to remote",
@@ -133,4 +133,4 @@ It follows a project from land purchase to final sale, in one app:
 
 <!-- ============ FOOTER ============ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B9D,50:764ba2,100:0d1117&height=110&section=footer" width="100%" />
-```
+
